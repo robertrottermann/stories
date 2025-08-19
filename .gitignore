@@ -1,0 +1,6 @@
+# Global ignores
+*.log
+my_2010_*
+*.tmp
+cache/
+.~lock.*
